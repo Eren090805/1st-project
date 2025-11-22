@@ -1,0 +1,485 @@
+* {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background-image: url("bgg.png");
+      background-size: cover;
+      font-family: 'Quicksand', sans-serif;
+      /* background: radial-gradient(circle at top, #000000 0, #060f37 50%, #020d3a 100%);
+      background: radial-gradient(circle at bottom, #000000 0, #020617 100%);
+      color: rgba(0, 0, 0, 0.423); */
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .navbar {
+      height: 200px;
+      display: flex;
+      align-items: top;
+      justify-content: space-between;
+      padding: 14px ;
+      background-image: url(nvbr.png);
+      border-bottom: 10px solid rgba(0, 0, 0, 0.625);
+      background-repeat: no-repeat;
+      background-size:cover;
+      background-position: bottom;
+      position:static;
+      top: 0;
+      z-index: 100;
+    }
+
+    .navbar-left {
+      display:flex;
+      align-items: end;
+        gap: 60px;
+
+      
+    }
+
+    .logo {
+     display: flex;
+     height: 170px;
+     width: 50px;
+     left: 0%;
+     top: 0%;
+    }
+
+    .logoimg {
+     display:flex;
+     height: 50px;
+     width: 50px;
+    }
+    
+
+    .search {
+      display: flex;
+      align-items: center;
+      gap: 50px;
+      padding: 4px 20px;
+      border-top-left-radius: 999px;
+      border-bottom-right-radius: 999px;
+      background: #020617;
+      border: 1px solid darkblue;
+    }
+
+    .search-input {
+      background: transparent;
+      border: none;
+      color: white;
+      font-size: 0.80rem;
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      outline: none;
+      width: 150px;
+    }
+
+
+    .search-btn {
+      border: none;
+      background: rgb(102, 0, 0);
+      color: #af9c9c;
+      font-weight: 600;
+      font-size: 0.86rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.25s, transform 0.1s;
+    }
+
+    .search-btn:hover {
+      background: darkred;
+      color:white;
+      transform: translateY(-1px);
+    }
+
+.search-box{
+  display: flex;
+}
+
+.district-box{
+ background: #020617;
+  color: #ffffff84;
+  padding: 4px 8px;
+  border: 1px solid #020617;
+  border-radius: 10px;
+  width: 60px;
+  border-right: none;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  outline: none;
+  cursor: pointer;
+}
+
+.district-box:focus{
+  width: auto;
+  min-width: 150px;
+}/
+
+
+
+    .navbar-right {
+      display: flex;
+      align-items: start;
+      gap: 10px;
+    }
+
+    .nav-btn {
+      background: green;
+      color:  #c4cfc3;
+      border-radius: 999px;
+      border: 1px solid rgb(86, 215, 86);
+      padding: 8px 25px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.25s, color 0.25s,;
+    }
+
+    .nav-btn.primary {
+      background:rgb(144, 27, 66);
+      color: #c4cfc3;
+      border-color: transparent;
+      border: 1px solid rgb(190, 151, 164);
+       padding: 8px 20px;
+      
+      
+    }
+
+    .nav-btn:hover {
+      color: white;
+      border-color: transparent;
+      transform: translateY(-1px);
+    }
+
+    
+    .main-content {
+      display: inline;
+      justify-content:center;
+      align-items: center;
+      padding: 40px 18px 32px;
+      gap: 20px;
+      align-items: top;
+      position: relative;
+
+    }
+
+    div.introduction {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      padding-top: 20px;
+      padding-bottom: 50px;
+    }
+
+    h1 {
+      display: flex;
+      width: min(1000px, 100%);
+      margin-top: 14px;
+      border-radius: 18px;
+      border: 3px solid #5b0000;
+      padding: 40px 18px;
+      text-align: center;
+      justify-content: center;
+      font-size: 2em;
+      color: #ffffff;
+      text-shadow: 2px 2px rgb(114, 39, 139);
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+      font-size: 1rem;
+      background: linear-gradient(135deg, rgba(88, 7, 7, 0.8), rgba(13, 13, 84, 0.9));
+    }
+
+    .project {
+      text-align: center;
+      width: 90%;
+      min-width: 100px;
+    }
+
+    .map {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 350px;
+      padding: 50px;
+      margin: 0 8vw;
+      border-radius: 30px;
+      background: linear-gradient(circle at top, #000000 0, #060f37 50%, #020d3a 100%);
+      background: linear-gradient(circle at bottom, #000000 0, #060f37 50%, #020d3a 100%);
+      color: rgba(0, 0, 0, 0.423);
+      box-shadow: 0 6px 32px rgb(0, 0, 0), 0 1.5px 8px rgb(0, 0, 0);
+      margin-top: 56px;
+      margin-bottom: 200px
+
+    }
+
+    #xd {
+      display: flex;
+      padding-top: 6px;
+      padding-right: 15px;
+    }
+    
+
+    .footer {
+      background:url(nvbr1.png);
+      background-repeat: no-repeat;
+      background-size: cover;
+      color: white;
+      text-align: center;
+      padding: 50px 10px 50px;
+      font-size: 0.9rem;
+      border-top: 10px solid rgba(0, 0, 0, 0.248);
+    }
+
+
+
+
+/* a1 */
+
+.a1 {
+  fill: rgba(30, 0, 78, 0.197);
+  
+}
+
+/* b1 */
+
+.b1 {
+  fill: #000000;
+  transition: all 0.5s ease-in-out;
+}
+.b1:hover{
+  fill: rgb(187, 19, 117);
+  cursor: pointer;
+}
+
+
+/* c1 */
+
+.c1 {
+  fill:rgb(0, 0, 0);
+  transition: all 0.5s ease-in-out;
+}
+.c1:hover{
+  fill:#6f6a93;
+  cursor: pointer;
+}
+
+/* d1 */
+
+.d1 {
+  fill:rgb(0, 0, 0);
+  transition: all 0.5s ease-in-out;
+}
+.d1:hover{
+  fill:rgb(0, 149, 255);
+  cursor: pointer;
+}
+
+/* e1 */
+
+.e1 {
+  fill:#000000;
+  transition: all 0.5s ease-in-out;
+}
+.e1:hover{
+  fill:#652985;
+  cursor: pointer;
+}
+
+/* f1 */
+
+.f1 {
+  fill:rgb(0, 0, 0);
+  transition: all 0.5s ease-in-out;
+}
+.f1:hover{
+  fill:#BF9F9F;
+  cursor: pointer;
+}
+
+/* g1 */
+
+.g1 {
+  fill:rgb(0, 0, 0);
+    transition: all 0.5s ease-in-out;
+}
+.g1:hover{
+  fill:#024d0e;
+  cursor: pointer;
+}
+
+/* h1 */
+
+.h1 {
+  fill:rgb(0, 0, 0);
+    transition: all 0.5s ease-in-out;
+}
+.h1:hover{
+  fill:#B53C12;
+  cursor: pointer;
+}
+
+/* i1 */
+
+.i1 {
+  fill:rgb(0, 0, 0);
+    transition: all 0.5s ease-in-out
+}
+.i1:hover{
+  fill:rgb(35, 35, 149);
+  cursor: pointer;
+}
+
+/* j1 */
+
+.j1 {
+  fill:rgb(0, 0, 0);
+    transition: all 0.5s ease-in-out;
+}
+.j1:hover{
+  fill:rgb(66, 2, 94);
+  cursor: pointer;
+}
+
+/* k1 */
+
+.k1 {
+  fill:#000000;
+    transition: all 0.5s ease-in-out;
+}
+.k1:hover{
+  fill:#069320;
+  cursor: pointer;
+}
+
+/* l1 */
+
+.l1 {
+  fill:#000000;
+    transition: all 0.5s ease-in-out;
+}
+.l1:hover{
+  fill:#960202;
+  cursor: pointer;
+}
+
+/* m1 */
+
+.m1 {
+  fill:#000000;
+  transition: all 0.5s ease-in-out;
+}
+.m1:hover{
+  fill:#924d03;
+ cursor: pointer;
+}
+
+/* n1 */
+
+.n1 {
+  fill:#000000;
+   transition: all 0.5s ease-in-out;
+}
+.n1:hover{
+  fill:#718000;
+   cursor: pointer;
+}
+
+/* o1 */
+
+.o1 {
+  fill:#000000;
+   transition: all 0.5s ease-in-out;
+}
+.o1:hover{
+  fill:#1c4f75;
+   cursor: pointer;
+}
+
+/* p1 */
+
+.p1 {
+  fill:#000000;
+   transition: all 0.5s ease-in-out;
+}
+.p1:hover{
+  fill:#de714c;
+   cursor: pointer;
+}
+
+/* q1 */
+
+.q1 {
+  fill:#000000;
+   transition: all 0.5s ease-in-out;
+}
+.q1:hover{
+  fill:#715102;
+   cursor: pointer;
+}
+
+/* r1 */
+
+.r1 {
+  fill:#000000;
+   transition: all 0.5s ease-in-out;
+}
+.r1:hover{
+  fill:#8c004f;
+   cursor: pointer;
+}
+
+/* s1 */
+
+.s1 {
+  fill:#000000;
+   transition: all 0.5s ease-in-out;
+}
+.s1:hover{
+  fill:#2f9241;
+   cursor: pointer;
+}
+
+/* t1 */
+
+.t1 {
+  fill:#000000;
+   transition: all 0.5s ease-in-out;
+}
+.t1:hover{
+  fill:#5b005e;
+   cursor: pointer;
+}
+
+/* u1 */
+
+.u1 {
+  fill:#000000;
+  transition: all 0.5s ease-in-out;
+
+}
+.u1:hover{
+  fill:rgb(189, 74, 17);
+   cursor: pointer;
+}
+
+/* v1 */
+
+.v1 {
+  fill:#000000;
+  transition: all 0.5s ease-in-out;
+}
+.v1:hover{
+  fill:#040e59;
+   cursor: pointer;
+}
+
+/* w1 */
+
+.w1 {
+  fill:#000000;
+    transition: all 0.5s ease-in-out;
+}
+.w1:hover{
+  fill:rgb(187, 193, 32)
+}
